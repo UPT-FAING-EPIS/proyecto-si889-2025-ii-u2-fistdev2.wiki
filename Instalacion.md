@@ -32,4 +32,4 @@ flutter build apk --release
 ---
 
 ### 🔙 Volver a la Wiki
-➡️ [Home](./Home.md)
+➡️ [[Home]]
