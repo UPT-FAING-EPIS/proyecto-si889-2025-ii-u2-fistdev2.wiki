@@ -30,11 +30,11 @@ EvoLearn está diseñada para **estudiantes** de cualquier nivel (universitario,
 
 | Página | Descripción |
 |-------|-------------|
-| 👉 [Instalación](./Instalacion.md) | Guía para instalar el frontend y backend |
-| 🎮 [Manual de Usuario](./Manual-de-Usuario.md) | Cómo usar EvoLearn paso a paso |
-| 🧩 [Arquitectura](./Arquitectura.md) | Tecnologías, módulos y estructura |
-| 🔮 [Roadmap / Futuras Versiones](./Roadmap.md) | Evolución planeada y nuevas características |
-| ❓ [FAQ](./FAQ.md) | Preguntas frecuentes |
+| 👉 [[Instalación]] | Guía para instalar el frontend y backend |
+| 🎮 [[Manual de Usuario]] | Cómo usar EvoLearn paso a paso |
+| 🧩 [[Arquitectura]] | Tecnologías, módulos y estructura |
+| 🔮 [[Roadmap / Futuras Versiones]] | Evolución planeada y nuevas características |
+| ❓ [[FAQ]] | Preguntas frecuentes |
 
 ---
 ## 🛠️ Stack Tecnológico (MVP)
